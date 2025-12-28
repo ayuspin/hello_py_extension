@@ -11,6 +11,8 @@ setup(
     name='hello_c',
     version='1.0',
     description='A demonstration of C extensions for Python',
+    author='Andrii Iuspin',
+    license='MIT',
     ext_modules=[hello_c_module],
     python_requires='>=3.6',
 )

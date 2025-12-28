@@ -45,3 +45,7 @@ python3 test.py
 ## How it works
 
 The extension uses the standard Python C API (`Python.h`). The build process is handled by `setuptools` through `setup.py`, which compiles the C code into a shared object (`.so`) file that Python can import directly.
+
+## License
+
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
