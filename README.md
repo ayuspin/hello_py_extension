@@ -1,6 +1,6 @@
 # Pure C Python Extension Example
 
-This project demonstrates how to create a Python extension module using pure C and the Python C API, without any C++ or third-party libraries like pybind11.
+This project demonstrates how to create a Python extension module using pure C and the Python C API.
 
 ## Features
 
@@ -30,7 +30,7 @@ This project demonstrates how to create a Python extension module using pure C a
    source venv/bin/activate
    ```
 
-2. Install the extension in editable mode:
+2. Install the extension in editable mode (links the project folder to your environment so changes to Python files are instant, though C changes still require re-compilation):
    ```bash
    pip install -e .
    ```
